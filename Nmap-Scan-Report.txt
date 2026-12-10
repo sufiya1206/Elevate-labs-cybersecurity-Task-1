@@ -1,0 +1,44 @@
+Task 1 – Scan Local Network for Open Ports
+
+Internship: Cybersecurity
+Tool Used: Nmap
+Operating System: Windows 11
+
+1. Objective
+
+The objective of this task was to scan my local network using Nmap and find active devices and open ports.
+
+2. Work Performed
+
+First, I installed Nmap on my Windows 11 laptop.
+
+Then I used Command Prompt to check my network configuration and identify the local network range.
+
+After that, I performed a TCP SYN scan using Nmap to identify active hosts and their open ports.
+
+I also used Nmap service detection to understand which services were running on the open ports of my own device.
+
+3. Scan Results
+
+During the network scan, I observed:
+
+- 7 hosts were up.
+- Open ports identified included:
+  - 135/tcp
+  - 139/tcp
+  - 445/tcp
+
+All IP addresses and identifying network details have been hidden for privacy.
+
+4. Understanding the Open Ports
+
+- Port 135: Used for Microsoft RPC communication.
+- Port 139: Used for NetBIOS session services.
+- Port 445: Used for SMB file and printer sharing.
+
+These ports are commonly used by Windows systems. However, they should be properly secured to prevent unauthorised access.
+
+. Conclusion
+
+I successfully performed a local network scan using Nmap and identified active hosts and open ports. This task helped me understand the basics of network scanning and why open ports need to be monitored and secured.
+
